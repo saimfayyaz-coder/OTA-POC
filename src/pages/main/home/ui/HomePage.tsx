@@ -1,5 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
+import DeviceInfo from 'react-native-device-info';
 import { useAppSelector } from '@/app/store/hooks';
 import { selectCurrentUserDisplayName } from '@/entities/user';
 import { LogoutListItem } from '@/features/logout';
@@ -19,6 +20,11 @@ export const HomePage: React.FC = () => {
             {t(TRANSLATION_KEYS.HOME_WELCOME, { name: displayName })}
           </Text>
           <Text variant="caption">{t(TRANSLATION_KEYS.HOME_OTA_HINT)}</Text>
+          <Text variant="caption">Test marker: OTA-3</Text>
+          <Text variant="caption">
+            Device: {DeviceInfo.getModel()} · Build: {DeviceInfo.getBuildNumber()} · Version:{' '}
+            {DeviceInfo.getVersion()}
+          </Text>
         </Stack>
       </Section>
       <OtaInfoSection />

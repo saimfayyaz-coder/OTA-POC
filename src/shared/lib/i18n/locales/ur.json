@@ -79,6 +79,7 @@
     "otaHint": "OTA اپڈیٹ آزمانے کے لیے یہ متن بدلیں اور npm run ota:stage چلائیں۔",
     "environment": "ماحول",
     "appVersion": "ایپ ورژن",
+    "otaRelease": "ریلیز",
     "otaChannel": "OTA چینل",
     "otaBundle": "OTA بنڈل"
   }

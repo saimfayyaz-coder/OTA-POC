@@ -66,11 +66,28 @@ OTA only carries JS and assets. After a native change (a new native library, per
 2. Run `npm run fingerprint` and commit `fingerprint.json`.
 3. Ship a new store or APK build. Old binaries won't receive bundles built for the new fingerprint.
 
+## OTA release numbers
+
+Each OTA release has a number: the `version` in [package.json](package.json). It ships inside the JS bundle, so the Home screen's **Release** row changes with every OTA, while **App version** (`versionName`) only changes with a new APK.
+
+- The number is `<versionName>.<n>`: APK `1.1` gets releases `1.1.1`, `1.1.2`… After `versionName` becomes `2.0`, the next release is `2.0.1`.
+- `npm run ota:stage` bumps the number, deploys it to staging, and labels the bundle with it. With a clean git tree it also commits the bump and tags it `ota-<release>`. Push tags with `git push --follow-tags`.
+- `npm run ota:prod` deploys the same number to production, without a bump. It refuses a release that was never deployed to staging, and warns when the code differs from that release's tag.
+- `npm run ota:dev` deploys as `<release>-dev`, without a bump.
+- A failed deploy, such as a fingerprint mismatch, restores the number.
+- Set the number before a store build (`npm version 2.0.0 --no-git-tag-version`), so the APK's own JS shows `2.0.0`.
+
+Release flow: commit, `npm run ota:stage`, test on a stage build, `npm run ota:prod`.
+
+Rollback: `npm run ota:rollback -- 1.1.9` disables release `1.1.9` in production (add `stage` or `dev` for another channel). Phones on it go back to the previous release on their next launch.
+
 ## Useful commands
 
 | Command | What it does |
 | --- | --- |
-| `npm run ota:dev` / `ota:stage` / `ota:prod` | Deploy an Android OTA bundle to that channel |
+| `npm run ota:stage` | Bump the release number, then deploy an Android OTA bundle to staging |
+| `npm run ota:prod` / `ota:dev` | Deploy the current release to production / dev |
+| `npm run ota:rollback -- <release> [stage]` | Disable a release, so phones go back to the previous one |
 | `npx hot-updater deploy -p ios -c <channel> -f` | Deploy an iOS OTA bundle |
 | `npm run ota:console` | Open the hot-updater console (bundles, rollback, insights) |
 | `npm run fingerprint` | Regenerate `fingerprint.json` |

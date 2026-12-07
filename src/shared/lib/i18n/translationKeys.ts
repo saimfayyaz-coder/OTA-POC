@@ -5,6 +5,7 @@ export enum TRANSLATION_KEYS {
   HOME_ENVIRONMENT = 'home.environment',
   HOME_APP_VERSION = 'home.appVersion',
   HOME_OTA_CHANNEL = 'home.otaChannel',
+  HOME_OTA_RELEASE = 'home.otaRelease',
   HOME_OTA_BUNDLE = 'home.otaBundle',
   // Common
   COMMON_LOADING = 'common.loading',

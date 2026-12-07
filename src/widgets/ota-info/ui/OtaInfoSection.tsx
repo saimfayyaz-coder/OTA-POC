@@ -13,6 +13,7 @@ export const OtaInfoSection: React.FC = () => {
     <>
       <ListItem title={t(TRANSLATION_KEYS.HOME_ENVIRONMENT)} value={config.appEnv} divider />
       <ListItem title={t(TRANSLATION_KEYS.HOME_APP_VERSION)} value={otaInfo.appVersion} divider />
+      <ListItem title={t(TRANSLATION_KEYS.HOME_OTA_RELEASE)} value={otaInfo.release} divider />
       <ListItem title={t(TRANSLATION_KEYS.HOME_OTA_CHANNEL)} value={otaInfo.channel} divider />
       <ListItem title={t(TRANSLATION_KEYS.HOME_OTA_BUNDLE)} value={otaInfo.bundleId} divider />
     </>

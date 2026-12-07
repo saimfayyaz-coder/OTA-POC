@@ -79,6 +79,7 @@
     "otaHint": "Modifiez ce texte et lancez npm run ota:stage pour tester une mise à jour OTA.",
     "environment": "Environnement",
     "appVersion": "Version de l'app",
+    "otaRelease": "Version OTA",
     "otaChannel": "Canal OTA",
     "otaBundle": "Bundle OTA"
   }

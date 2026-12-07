@@ -1,7 +1,7 @@
 {
   "ios": {
     "engine": "hot-updater/interface@1",
-    "hash": "d34c3bb08b3654da816a0e256e6c4466c8b038c3246ebcf2a70feee733d5284a",
+    "hash": "ff1e1d4e4e9c974523ea0a399a9029e9a689db047200be865d71e6a7905490ac",
     "sources": [
       {
         "type": "contents",
@@ -29,6 +29,15 @@
           "native-dependency"
         ],
         "hash": "33b13f68b21b2bb7b6bc6a19ba9e9cc9d741bde44cb3bbf6d1ebdcb006f765f7"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-device-info",
+        "contents": "react-native-device-info@15.0.2",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "aa8918d442791ee9ae2c6aaaf82b749307d9b9a5d151caa62469516265934952"
       },
       {
         "type": "contents",
@@ -175,7 +184,7 @@
   },
   "android": {
     "engine": "hot-updater/interface@1",
-    "hash": "cb1ed476fcda97d7f05e5d8e2779303ed3a882313e61ca014a217226f553b5a0",
+    "hash": "b3bf1409fd52f348d5a89e6f653c6b540612457f3a3e2858d1b4af4405788b19",
     "sources": [
       {
         "type": "contents",
@@ -203,6 +212,15 @@
           "native-dependency"
         ],
         "hash": "33b13f68b21b2bb7b6bc6a19ba9e9cc9d741bde44cb3bbf6d1ebdcb006f765f7"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-device-info",
+        "contents": "react-native-device-info@15.0.2",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "aa8918d442791ee9ae2c6aaaf82b749307d9b9a5d151caa62469516265934952"
       },
       {
         "type": "contents",
