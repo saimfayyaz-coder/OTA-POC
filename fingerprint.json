@@ -1,0 +1,377 @@
+{
+  "ios": {
+    "engine": "hot-updater/interface@1",
+    "hash": "d34c3bb08b3654da816a0e256e6c4466c8b038c3246ebcf2a70feee733d5284a",
+    "sources": [
+      {
+        "type": "contents",
+        "id": "dependency:@hot-updater/react-native",
+        "contents": "@hot-updater/react-native@1.1.23",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "14c42b9e317ee02044cfeecc31e23904eb30c0d750e72009a2dec8476d7539b2"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-bootsplash",
+        "contents": "react-native-bootsplash@7.3.3",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "06cc8c08cfdcd512c117d1ceb671dcd672eca8f7c35d5e015d9c612fc6e49423"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-config",
+        "contents": "react-native-config@1.7.2",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "33b13f68b21b2bb7b6bc6a19ba9e9cc9d741bde44cb3bbf6d1ebdcb006f765f7"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-gesture-handler",
+        "contents": "react-native-gesture-handler@3.3.0",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "bfeac06f1d3fa2496991fba69820c3b7d9e11291ed352341560234497635673e"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-keyboard-controller",
+        "contents": "react-native-keyboard-controller@1.22.5",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "e3c71f27977c8250d21ecdb2a3769a6d6eddc3ade4bd1ea4f65a36a4832dd5b2"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-keychain",
+        "contents": "react-native-keychain@10.0.0",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "2dc973e15313d3aa565b45071238ab3c478ab69da1b1c257487a7a4bf9203362"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-localize",
+        "contents": "react-native-localize@3.7.2",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "a54f0b80a6fd80e893d9c3b9b42fc105ca378b2e5f5f6523ac4765af782be129"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-mmkv",
+        "contents": "react-native-mmkv@4.3.2",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "cfa137b4ab26397f8a56d8f0bc777a7a8e37fbfd51ea453ba3ddd8f6a4b12567"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-nitro-modules",
+        "contents": "react-native-nitro-modules@0.37.1",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "557f725682df9caec38b27aedc461b2b1e4cd048de67548db87a83ba62c123ac"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-reanimated",
+        "contents": "react-native-reanimated@4.6.0",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "cbc4b0e2c9ba13f99a296002fd48556ce02142bc5ebfdaa0688c89b0611fde76"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-safe-area-context",
+        "contents": "react-native-safe-area-context@5.10.0",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "3c259779d62854ea739f231b4426019c776421f8e0470c176e267a8a3576044e"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-screens",
+        "contents": "react-native-screens@4.28.0",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "8a179b359b8525f21c1db4766d8aa553521902ef5f61812229a638d8520db652"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-vector-icons",
+        "contents": "react-native-vector-icons@10.3.0",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "b6a4460b3e272644fc9f3b2356dc17d9b7526236fb12edf4a8ff714e74012296"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-worklets",
+        "contents": "react-native-worklets@0.12.2",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "2ea42ea7912f8cf327758c0b0f480f47adc8d5ae8149abbd1a9a0717381d3f0d"
+      },
+      {
+        "type": "contents",
+        "id": "nativeVersion",
+        "contents": "1",
+        "reasons": [
+          "config"
+        ],
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+      },
+      {
+        "type": "contents",
+        "id": "runtime",
+        "contents": "react-native@0.87.1",
+        "reasons": [
+          "runtime"
+        ],
+        "hash": "b365f33551a2e51095b8284642d444d3bda3f8e339e8a0f3845a1079dd058f27"
+      },
+      {
+        "type": "file",
+        "filePath": ".env.development",
+        "reasons": [
+          "extra-source"
+        ],
+        "hash": "8413b4ccd659097463704378cb3c0e0d5d09a9611b4d49d5b90457ca07016fd1"
+      },
+      {
+        "type": "file",
+        "filePath": ".env.production",
+        "reasons": [
+          "extra-source"
+        ],
+        "hash": "73ddb7e7101a475b1496b0ef1428d5a5a6b00c78ab4fa7a86bd7c82af3aa797a"
+      },
+      {
+        "type": "file",
+        "filePath": ".env.staging",
+        "reasons": [
+          "extra-source"
+        ],
+        "hash": "d6006014584ccaccc2bf2a6175735fb89ac4621f6316f0544509f205b7930e9c"
+      }
+    ]
+  },
+  "android": {
+    "engine": "hot-updater/interface@1",
+    "hash": "cb1ed476fcda97d7f05e5d8e2779303ed3a882313e61ca014a217226f553b5a0",
+    "sources": [
+      {
+        "type": "contents",
+        "id": "dependency:@hot-updater/react-native",
+        "contents": "@hot-updater/react-native@1.1.23",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "14c42b9e317ee02044cfeecc31e23904eb30c0d750e72009a2dec8476d7539b2"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-bootsplash",
+        "contents": "react-native-bootsplash@7.3.3",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "06cc8c08cfdcd512c117d1ceb671dcd672eca8f7c35d5e015d9c612fc6e49423"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-config",
+        "contents": "react-native-config@1.7.2",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "33b13f68b21b2bb7b6bc6a19ba9e9cc9d741bde44cb3bbf6d1ebdcb006f765f7"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-gesture-handler",
+        "contents": "react-native-gesture-handler@3.3.0",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "bfeac06f1d3fa2496991fba69820c3b7d9e11291ed352341560234497635673e"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-keyboard-controller",
+        "contents": "react-native-keyboard-controller@1.22.5",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "e3c71f27977c8250d21ecdb2a3769a6d6eddc3ade4bd1ea4f65a36a4832dd5b2"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-keychain",
+        "contents": "react-native-keychain@10.0.0",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "2dc973e15313d3aa565b45071238ab3c478ab69da1b1c257487a7a4bf9203362"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-localize",
+        "contents": "react-native-localize@3.7.2",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "a54f0b80a6fd80e893d9c3b9b42fc105ca378b2e5f5f6523ac4765af782be129"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-mmkv",
+        "contents": "react-native-mmkv@4.3.2",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "cfa137b4ab26397f8a56d8f0bc777a7a8e37fbfd51ea453ba3ddd8f6a4b12567"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-nitro-modules",
+        "contents": "react-native-nitro-modules@0.37.1",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "557f725682df9caec38b27aedc461b2b1e4cd048de67548db87a83ba62c123ac"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-reanimated",
+        "contents": "react-native-reanimated@4.6.0",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "cbc4b0e2c9ba13f99a296002fd48556ce02142bc5ebfdaa0688c89b0611fde76"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-safe-area-context",
+        "contents": "react-native-safe-area-context@5.10.0",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "3c259779d62854ea739f231b4426019c776421f8e0470c176e267a8a3576044e"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-screens",
+        "contents": "react-native-screens@4.28.0",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "8a179b359b8525f21c1db4766d8aa553521902ef5f61812229a638d8520db652"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-vector-icons",
+        "contents": "react-native-vector-icons@10.3.0",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "b6a4460b3e272644fc9f3b2356dc17d9b7526236fb12edf4a8ff714e74012296"
+      },
+      {
+        "type": "contents",
+        "id": "dependency:react-native-worklets",
+        "contents": "react-native-worklets@0.12.2",
+        "reasons": [
+          "native-dependency"
+        ],
+        "hash": "2ea42ea7912f8cf327758c0b0f480f47adc8d5ae8149abbd1a9a0717381d3f0d"
+      },
+      {
+        "type": "contents",
+        "id": "nativeVersion",
+        "contents": "1",
+        "reasons": [
+          "config"
+        ],
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+      },
+      {
+        "type": "contents",
+        "id": "runtime",
+        "contents": "react-native@0.87.1",
+        "reasons": [
+          "runtime"
+        ],
+        "hash": "b365f33551a2e51095b8284642d444d3bda3f8e339e8a0f3845a1079dd058f27"
+      },
+      {
+        "type": "contents",
+        "id": "setting:android:hermesEnabled",
+        "contents": "true",
+        "reasons": [
+          "native-setting"
+        ],
+        "hash": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      },
+      {
+        "type": "contents",
+        "id": "setting:android:newArchEnabled",
+        "contents": "true",
+        "reasons": [
+          "native-setting"
+        ],
+        "hash": "b5bea41b6c623f7c09f1bf24dcae58ebab3c0cdd90ad966bc43a45b44867e12b"
+      },
+      {
+        "type": "file",
+        "filePath": ".env.development",
+        "reasons": [
+          "extra-source"
+        ],
+        "hash": "8413b4ccd659097463704378cb3c0e0d5d09a9611b4d49d5b90457ca07016fd1"
+      },
+      {
+        "type": "file",
+        "filePath": ".env.production",
+        "reasons": [
+          "extra-source"
+        ],
+        "hash": "73ddb7e7101a475b1496b0ef1428d5a5a6b00c78ab4fa7a86bd7c82af3aa797a"
+      },
+      {
+        "type": "file",
+        "filePath": ".env.staging",
+        "reasons": [
+          "extra-source"
+        ],
+        "hash": "d6006014584ccaccc2bf2a6175735fb89ac4621f6316f0544509f205b7930e9c"
+      }
+    ]
+  },
+  "inputs": {
+    "adapter": "bare",
+    "extraSources": [
+      ".env.development",
+      ".env.staging",
+      ".env.production"
+    ],
+    "nativeVersion": 1
+  }
+}

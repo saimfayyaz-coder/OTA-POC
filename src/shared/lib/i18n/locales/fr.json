@@ -1,0 +1,85 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "back": "Retour",
+    "close": "Fermer",
+    "show": "Afficher",
+    "hide": "Masquer",
+    "ok": "OK",
+    "cancel": "Annuler"
+  },
+  "auth": {
+    "login": {
+      "identifierPlaceholder": "Nom d'utilisateur ou e-mail",
+      "passwordPlaceholder": "Mot de passe",
+      "logInButton": "Se connecter",
+      "invalidCredentials": "Identifiants invalides.",
+      "loginFailed": "Échec de la connexion. Vérifiez vos identifiants.",
+      "identifierRequired": "Le nom d'utilisateur ou e-mail est requis.",
+      "passwordRequired": "Le mot de passe est requis.",
+      "passwordMinLength": "Le mot de passe doit comporter au moins 6 caractères."
+    }
+  },
+  "settings": {
+    "logout": "Se déconnecter",
+    "logoutConfirmTitle": "Se déconnecter de votre compte ?",
+    "logoutConfirmMessage": "Vous devrez vous reconnecter pour utiliser Instagram."
+  },
+  "errors": {
+    "INVALID_CREDENTIALS": "Identifiants invalides.",
+    "INCORRECT_PASSWORD": "Mot de passe incorrect.",
+    "EMAIL_ALREADY_EXISTS": "Un compte existe déjà avec cet e-mail.",
+    "USERNAME_ALREADY_EXISTS": "Ce nom d'utilisateur est déjà pris.",
+    "USERNAME_REQUIRED": "Le nom d'utilisateur est requis.",
+    "INVALID_USERNAME": "Nom d'utilisateur invalide.",
+    "EMAIL_NOT_VERIFIED": "Votre e-mail n'est pas vérifié. Consultez vos e-mails pour obtenir le code.",
+    "INVALID_OTP": "Code de confirmation incorrect.",
+    "OTP_EXPIRED": "Le code de confirmation a expiré. Demandez un nouveau code.",
+    "USER_NOT_FOUND": "Aucun compte trouvé avec ce nom d'utilisateur ou cet e-mail.",
+    "VALIDATION_FAILED": "Vérifiez les champs ci-dessous.",
+    "DEVICE_TOKEN_REQUIRED": "Le jeton d'appareil est requis.",
+    "TOKEN_REQUIRED": "Authentification requise. Connectez-vous.",
+    "TOKEN_EXPIRED": "Votre session a expiré. Veuillez vous reconnecter.",
+    "TOKEN_INVALID": "Session invalide. Veuillez vous reconnecter.",
+    "REFRESH_TOKEN_REQUIRED": "Jeton manquant. Veuillez vous reconnecter.",
+    "REFRESH_TOKEN_INVALID": "Jeton de session invalide. Veuillez vous reconnecter.",
+    "REFRESH_TOKEN_EXPIRED": "Votre session a expiré. Veuillez vous reconnecter.",
+    "INVALID_RESET_TOKEN": "Le lien ou jeton de réinitialisation a expiré ou est invalide. Demandez un nouveau code.",
+    "SERVER_ERROR": "Une erreur est survenue. Veuillez réessayer plus tard.",
+    "FORBIDDEN": "Vous n'avez pas la permission d'effectuer cette action.",
+    "NETWORK_ERROR": "Aucune connexion Internet. Veuillez réessayer.",
+    "TIMEOUT_ERROR": "Délai d'attente dépassé. Veuillez réessayer.",
+    "UNKNOWN": "Une erreur inattendue est survenue.",
+    "POST_NOT_FOUND": "Cette publication n’est plus disponible.",
+    "POST_MEDIA_REQUIRED": "Ajoutez au moins une photo.",
+    "POST_TOO_MANY_MEDIA": "Cette publication contient trop de photos.",
+    "CAPTION_TOO_LONG": "La légende est trop longue.",
+    "TOO_MANY_HASHTAGS": "La légende contient trop de hashtags.",
+    "TOO_MANY_MENTIONS": "La légende mentionne trop de comptes.",
+    "INVALID_ASPECT_RATIO": "Ce format de photo n’est pas pris en charge.",
+    "MEDIA_NOT_FOUND": "Certaines photos ne sont plus disponibles. Veuillez réessayer.",
+    "INVALID_IMAGE": "Ce fichier n’est pas une image prise en charge.",
+    "FILE_TOO_LARGE": "Cette photo est trop volumineuse.",
+    "UPLOAD_FAILED": "Impossible d’envoyer la photo. Veuillez réessayer.",
+    "RATE_LIMITED": "Vous faites cela trop souvent. Réessayez plus tard.",
+    "CANNOT_FOLLOW_SELF": "Vous ne pouvez pas vous suivre vous-même."
+  },
+  "time": {
+    "justNow": "À l’instant",
+    "minutes": "{{value}} min",
+    "hours": "{{value}} h",
+    "days": "{{value}} j",
+    "weeks": "{{value}} sem"
+  },
+  "app": {
+    "name": "OtaPoc"
+  },
+  "home": {
+    "welcome": "Bienvenue, {{name}}",
+    "otaHint": "Modifiez ce texte et lancez npm run ota:stage pour tester une mise à jour OTA.",
+    "environment": "Environnement",
+    "appVersion": "Version de l'app",
+    "otaChannel": "Canal OTA",
+    "otaBundle": "Bundle OTA"
+  }
+}

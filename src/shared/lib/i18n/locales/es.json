@@ -1,0 +1,85 @@
+{
+  "common": {
+    "loading": "Cargando...",
+    "back": "Atrás",
+    "close": "Cerrar",
+    "show": "Mostrar",
+    "hide": "Ocultar",
+    "ok": "Aceptar",
+    "cancel": "Cancelar"
+  },
+  "auth": {
+    "login": {
+      "identifierPlaceholder": "Usuario o correo electrónico",
+      "passwordPlaceholder": "Contraseña",
+      "logInButton": "Iniciar sesión",
+      "invalidCredentials": "Usuario o contraseña incorrectos.",
+      "loginFailed": "Error al iniciar sesión. Intenta nuevamente.",
+      "identifierRequired": "Se requiere usuario o correo electrónico.",
+      "passwordRequired": "Se requiere contraseña.",
+      "passwordMinLength": "La contraseña debe tener al menos 6 caracteres."
+    }
+  },
+  "settings": {
+    "logout": "Cerrar sesión",
+    "logoutConfirmTitle": "¿Cerrar sesión en tu cuenta?",
+    "logoutConfirmMessage": "Tendrás que volver a iniciar sesión para usar Instagram."
+  },
+  "errors": {
+    "INVALID_CREDENTIALS": "Usuario o contraseña incorrectos.",
+    "INCORRECT_PASSWORD": "Contraseña incorrecta.",
+    "EMAIL_ALREADY_EXISTS": "Ya existe una cuenta con este correo electrónico.",
+    "USERNAME_ALREADY_EXISTS": "Este nombre de usuario ya está en uso.",
+    "USERNAME_REQUIRED": "Se requiere nombre de usuario.",
+    "INVALID_USERNAME": "El nombre de usuario no es válido.",
+    "EMAIL_NOT_VERIFIED": "Tu correo electrónico no está verificado. Revisa tu correo para obtener el código.",
+    "INVALID_OTP": "Código de confirmación incorrecto.",
+    "OTP_EXPIRED": "El código de confirmación ha caducado. Solicita uno nuevo.",
+    "USER_NOT_FOUND": "No se encontró ninguna cuenta con este usuario o correo electrónico.",
+    "VALIDATION_FAILED": "Por favor revisa los campos abajo.",
+    "DEVICE_TOKEN_REQUIRED": "Se requiere el token del dispositivo.",
+    "TOKEN_REQUIRED": "Se requiere autenticación. Por favor inicia sesión.",
+    "TOKEN_EXPIRED": "Tu sesión ha expirado. Por favor inicia sesión nuevamente.",
+    "TOKEN_INVALID": "Sesión inválida. Por favor inicia sesión nuevamente.",
+    "REFRESH_TOKEN_REQUIRED": "Falta el token de sesión. Por favor inicia sesión nuevamente.",
+    "REFRESH_TOKEN_INVALID": "Token de sesión inválido. Por favor inicia sesión nuevamente.",
+    "REFRESH_TOKEN_EXPIRED": "Tu sesión ha expirado. Por favor inicia sesión nuevamente.",
+    "INVALID_RESET_TOKEN": "El código o enlace de restablecimiento ha caducado o no es válido. Solicita un nuevo código.",
+    "SERVER_ERROR": "Algo salió mal. Por favor intenta de nuevo más tarde.",
+    "FORBIDDEN": "No tienes permiso para hacer esto.",
+    "NETWORK_ERROR": "Sin conexión a internet. Intenta nuevamente.",
+    "TIMEOUT_ERROR": "Se agotó el tiempo de espera. Inténtalo de nuevo.",
+    "UNKNOWN": "Ocurrió un error inesperado.",
+    "POST_NOT_FOUND": "Esta publicación ya no está disponible.",
+    "POST_MEDIA_REQUIRED": "Añade al menos una foto.",
+    "POST_TOO_MANY_MEDIA": "Esta publicación tiene demasiadas fotos.",
+    "CAPTION_TOO_LONG": "El pie de foto es demasiado largo.",
+    "TOO_MANY_HASHTAGS": "El pie de foto tiene demasiados hashtags.",
+    "TOO_MANY_MENTIONS": "El pie de foto menciona demasiadas cuentas.",
+    "INVALID_ASPECT_RATIO": "Esta forma de foto no es compatible.",
+    "MEDIA_NOT_FOUND": "Algunas fotos ya no están disponibles. Inténtalo de nuevo.",
+    "INVALID_IMAGE": "Este archivo no es una imagen compatible.",
+    "FILE_TOO_LARGE": "Esta foto es demasiado grande.",
+    "UPLOAD_FAILED": "No se pudo subir la foto. Inténtalo de nuevo.",
+    "RATE_LIMITED": "Lo estás haciendo con demasiada frecuencia. Inténtalo más tarde.",
+    "CANNOT_FOLLOW_SELF": "No puedes seguirte a ti mismo."
+  },
+  "time": {
+    "justNow": "Justo ahora",
+    "minutes": "{{value}} min",
+    "hours": "{{value}} h",
+    "days": "{{value}} d",
+    "weeks": "{{value}} sem"
+  },
+  "app": {
+    "name": "OtaPoc"
+  },
+  "home": {
+    "welcome": "Bienvenido, {{name}}",
+    "otaHint": "Cambia este texto y ejecuta npm run ota:stage para probar una actualización OTA.",
+    "environment": "Entorno",
+    "appVersion": "Versión de la app",
+    "otaChannel": "Canal OTA",
+    "otaBundle": "Paquete OTA"
+  }
+}

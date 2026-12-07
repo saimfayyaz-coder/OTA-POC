@@ -1,0 +1,72 @@
+export const API_ERROR_CODES = {
+  EMAIL_NOT_VERIFIED: 'EMAIL_NOT_VERIFIED',
+  INVALID_CREDENTIALS: 'INVALID_CREDENTIALS',
+  INCORRECT_PASSWORD: 'INCORRECT_PASSWORD',
+  EMAIL_ALREADY_EXISTS: 'EMAIL_ALREADY_EXISTS',
+  USERNAME_ALREADY_EXISTS: 'USERNAME_ALREADY_EXISTS',
+  USER_NOT_FOUND: 'USER_NOT_FOUND',
+  INVALID_OTP: 'INVALID_OTP',
+  OTP_EXPIRED: 'OTP_EXPIRED',
+  TOKEN_INVALID: 'TOKEN_INVALID',
+  TOKEN_REQUIRED: 'TOKEN_REQUIRED',
+  TOKEN_EXPIRED: 'TOKEN_EXPIRED',
+  REFRESH_TOKEN_REQUIRED: 'REFRESH_TOKEN_REQUIRED',
+  REFRESH_TOKEN_INVALID: 'REFRESH_TOKEN_INVALID',
+  REFRESH_TOKEN_EXPIRED: 'REFRESH_TOKEN_EXPIRED',
+  INVALID_RESET_TOKEN: 'INVALID_RESET_TOKEN',
+  FETCH_ERROR: 'FETCH_ERROR',
+  TIMEOUT_ERROR: 'TIMEOUT_ERROR',
+  NETWORK_ERROR: 'NETWORK_ERROR',
+  PARSING_ERROR: 'PARSING_ERROR',
+  SERVER_ERROR: 'SERVER_ERROR',
+  VALIDATION_FAILED: 'VALIDATION_FAILED',
+  POST_NOT_FOUND: 'POST_NOT_FOUND',
+  MEDIA_NOT_FOUND: 'MEDIA_NOT_FOUND',
+  UNKNOWN: 'UNKNOWN',
+} as const;
+
+export type ApiErrorCode =
+  (typeof API_ERROR_CODES)[keyof typeof API_ERROR_CODES];
+
+export const API_TIMEOUT_MS = 15000;
+// Photo uploads on a slow connection need longer than normal requests
+export const UPLOAD_TIMEOUT_MS = 60000;
+
+// Substrings in a FETCH_ERROR message that mean the request was aborted or timed out
+export const TIMEOUT_ERROR_MESSAGES = ['Abort', 'timeout'];
+
+export const HTTP_STATUS = {
+  OK: 200,
+  BAD_REQUEST: 400,
+  UNAUTHORIZED: 401,
+  FORBIDDEN: 403,
+  NOT_FOUND: 404,
+  INTERNAL_SERVER_ERROR: 500,
+} as const;
+
+export type HttpStatus = (typeof HTTP_STATUS)[keyof typeof HTTP_STATUS];
+
+export const HTTP_METHODS = {
+  GET: 'GET',
+  POST: 'POST',
+  PATCH: 'PATCH',
+  PUT: 'PUT',
+  DELETE: 'DELETE',
+} as const;
+
+export type HttpMethod = (typeof HTTP_METHODS)[keyof typeof HTTP_METHODS];
+
+export const API_ENDPOINTS = {
+  AUTH: {
+    LOGIN: '/auth/login',
+    ME: '/auth/me',
+    REFRESH_TOKEN: '/auth/refresh-token',
+    LOGOUT: '/auth/logout',
+  },
+} as const;
+
+// Public auth endpoints: a 401 here is a real error (e.g. wrong password), not an expired session
+export const NO_REAUTH_ENDPOINTS: readonly string[] = [
+  API_ENDPOINTS.AUTH.LOGIN,
+  API_ENDPOINTS.AUTH.REFRESH_TOKEN,
+];

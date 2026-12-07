@@ -1,0 +1,28 @@
+import React from 'react';
+import { useTranslation } from 'react-i18next';
+import { useAppSelector } from '@/app/store/hooks';
+import { selectCurrentUserDisplayName } from '@/entities/user';
+import { LogoutListItem } from '@/features/logout';
+import { OtaInfoSection } from '@/widgets/ota-info';
+import { Header, Screen, Section, Stack, Text } from '@/shared/ui';
+import { TRANSLATION_KEYS } from '@/shared/lib/i18n/translationKeys';
+
+export const HomePage: React.FC = () => {
+  const { t } = useTranslation();
+  const displayName = useAppSelector(selectCurrentUserDisplayName);
+
+  return (
+    <Screen preset="scroll" header={<Header leftTitle={t(TRANSLATION_KEYS.APP_NAME)} />}>
+      <Section>
+        <Stack gap="sm">
+          <Text variant="heading" weight="bold">
+            {t(TRANSLATION_KEYS.HOME_WELCOME, { name: displayName })}
+          </Text>
+          <Text variant="caption">{t(TRANSLATION_KEYS.HOME_OTA_HINT)}</Text>
+        </Stack>
+      </Section>
+      <OtaInfoSection />
+      <LogoutListItem />
+    </Screen>
+  );
+};

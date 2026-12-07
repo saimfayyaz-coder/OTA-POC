@@ -1,0 +1,85 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "back": "Back",
+    "close": "Close",
+    "show": "Show",
+    "hide": "Hide",
+    "ok": "OK",
+    "cancel": "Cancel"
+  },
+  "auth": {
+    "login": {
+      "identifierPlaceholder": "Username or email",
+      "passwordPlaceholder": "Password",
+      "logInButton": "Log in",
+      "invalidCredentials": "Invalid username or password.",
+      "loginFailed": "Failed to log in. Please check your network and credentials.",
+      "identifierRequired": "Username or email is required.",
+      "passwordRequired": "Password is required.",
+      "passwordMinLength": "Password must be at least 6 characters."
+    }
+  },
+  "settings": {
+    "logout": "Log out",
+    "logoutConfirmTitle": "Log out of your account?",
+    "logoutConfirmMessage": "You will need to log in again to use Instagram."
+  },
+  "errors": {
+    "INVALID_CREDENTIALS": "Invalid username or password.",
+    "INCORRECT_PASSWORD": "Incorrect password.",
+    "EMAIL_ALREADY_EXISTS": "An account with this email already exists.",
+    "USERNAME_ALREADY_EXISTS": "This username is already taken.",
+    "USERNAME_REQUIRED": "Username is required.",
+    "INVALID_USERNAME": "Username can only contain letters, numbers, periods, and underscores.",
+    "EMAIL_NOT_VERIFIED": "Your email is not verified. Please check your email for the confirmation code.",
+    "INVALID_OTP": "Incorrect confirmation code. Please check and try again.",
+    "OTP_EXPIRED": "Confirmation code has expired. Please request a new code.",
+    "USER_NOT_FOUND": "No account found with this username or email.",
+    "VALIDATION_FAILED": "Please check the fields below.",
+    "DEVICE_TOKEN_REQUIRED": "Device token is required.",
+    "TOKEN_REQUIRED": "Authentication required. Please log in.",
+    "TOKEN_EXPIRED": "Your session has expired. Please log in again.",
+    "TOKEN_INVALID": "Invalid session. Please log in again.",
+    "REFRESH_TOKEN_REQUIRED": "Session token missing. Please log in again.",
+    "REFRESH_TOKEN_INVALID": "Invalid session token. Please log in again.",
+    "REFRESH_TOKEN_EXPIRED": "Your session has expired. Please log in again.",
+    "INVALID_RESET_TOKEN": "Reset link or token has expired or is invalid. Please request a new code.",
+    "SERVER_ERROR": "Something went wrong. Please try again later.",
+    "FORBIDDEN": "You don't have permission to do this.",
+    "NETWORK_ERROR": "No internet connection. Please try again.",
+    "TIMEOUT_ERROR": "Request timed out. Please try again.",
+    "UNKNOWN": "An unexpected error occurred.",
+    "POST_NOT_FOUND": "This post is no longer available.",
+    "POST_MEDIA_REQUIRED": "Add at least one photo.",
+    "POST_TOO_MANY_MEDIA": "This post has too many photos.",
+    "CAPTION_TOO_LONG": "Caption is too long.",
+    "TOO_MANY_HASHTAGS": "Caption has too many hashtags.",
+    "TOO_MANY_MENTIONS": "Caption mentions too many accounts.",
+    "INVALID_ASPECT_RATIO": "This photo shape isn't supported.",
+    "MEDIA_NOT_FOUND": "Some photos are no longer available. Please try again.",
+    "INVALID_IMAGE": "This file isn't a supported image.",
+    "FILE_TOO_LARGE": "This photo is too large.",
+    "UPLOAD_FAILED": "Couldn't upload the photo. Please try again.",
+    "RATE_LIMITED": "You're doing that too often. Try again later.",
+    "CANNOT_FOLLOW_SELF": "You can't follow yourself."
+  },
+  "time": {
+    "justNow": "Just now",
+    "minutes": "{{value}}m",
+    "hours": "{{value}}h",
+    "days": "{{value}}d",
+    "weeks": "{{value}}w"
+  },
+  "app": {
+    "name": "OtaPoc"
+  },
+  "home": {
+    "welcome": "Welcome, {{name}}",
+    "otaHint": "Change this text and run npm run ota:stage to test an OTA update.",
+    "environment": "Environment",
+    "appVersion": "App version",
+    "otaChannel": "OTA channel",
+    "otaBundle": "OTA bundle"
+  }
+}

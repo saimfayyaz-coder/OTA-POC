@@ -1,0 +1,85 @@
+{
+  "common": {
+    "loading": "لوڈ ہو رہا ہے...",
+    "back": "پیچھے",
+    "close": "بند کریں",
+    "show": "دیکھیں",
+    "hide": "چھپائیں",
+    "ok": "ٹھیک ہے",
+    "cancel": "منسوخ کریں"
+  },
+  "auth": {
+    "login": {
+      "identifierPlaceholder": "صارف نام یا ای میل",
+      "passwordPlaceholder": "پاس ورڈ",
+      "logInButton": "لاگ ان کریں",
+      "invalidCredentials": "غلط صارف نام یا پاس ورڈ۔",
+      "loginFailed": "لاگ ان کرنے میں ناکامی۔ براے مہربانی اپنے کریڈنشلز چیک کریں۔",
+      "identifierRequired": "صارف نام یا ای میل درکار ہے۔",
+      "passwordRequired": "پاس ورڈ درکار ہے۔",
+      "passwordMinLength": "پاس ورڈ کم از کم 6 حروف پر مشتمل ہونا چاہیے۔"
+    }
+  },
+  "settings": {
+    "logout": "لاگ آؤٹ",
+    "logoutConfirmTitle": "اپنے اکاؤنٹ سے لاگ آؤٹ کریں؟",
+    "logoutConfirmMessage": "Instagram استعمال کرنے کے لیے آپ کو دوبارہ لاگ ان کرنا ہوگا۔"
+  },
+  "errors": {
+    "INVALID_CREDENTIALS": "غلط صارف نام یا پاس ورڈ۔",
+    "INCORRECT_PASSWORD": "غلط پاس ورڈ۔",
+    "EMAIL_ALREADY_EXISTS": "اس ای میل کے ساتھ پہلے ہی ایک اکاؤنٹ موجود ہے۔",
+    "USERNAME_ALREADY_EXISTS": "یہ صارف نام پہلے سے زیر استعمال ہے۔",
+    "USERNAME_REQUIRED": "صارف نام درکار ہے۔",
+    "INVALID_USERNAME": "صارف نام درست نہیں ہے۔",
+    "EMAIL_NOT_VERIFIED": "آپ کا ای میل تصدیق شدہ نہیں ہے۔ براہ کرم تصدیقی کوڈ درج کریں۔",
+    "INVALID_OTP": "غلط تصدیقی کوڈ۔ براہ کرم دوبارہ چیک کریں۔",
+    "OTP_EXPIRED": "تصدیقی کوڈ کی میعاد ختم ہو چکی ہے۔ نیا کوڈ طلب کریں۔",
+    "USER_NOT_FOUND": "اس صارف نام یا ای میل کے ساتھ کوئی اکاؤنٹ نہیں ملا۔",
+    "VALIDATION_FAILED": "براہ کرم نیچے دیئے گئے فیلڈز کو چیک کریں۔",
+    "DEVICE_TOKEN_REQUIRED": "ڈیوائس ٹوکن درکار ہے۔",
+    "TOKEN_REQUIRED": "توثیق درکار ہے۔ براہ کرم لاگ ان کریں۔",
+    "TOKEN_EXPIRED": "آپ کا سیشن ختم ہو گیا ہے۔ براہ کرم دوبارہ لاگ ان کریں۔",
+    "TOKEN_INVALID": "ناقص سیشن۔ براہ کرم دوبارہ لاگ ان کریں۔",
+    "REFRESH_TOKEN_REQUIRED": "سیشن ٹوکن غائب ہے۔ براہ کرم دوبارہ لاگ ان کریں۔",
+    "REFRESH_TOKEN_INVALID": "ناقص سیشن ٹوکن۔ براہ کرم دوبارہ لاگ ان کریں۔",
+    "REFRESH_TOKEN_EXPIRED": "آپ کا سیشن ختم ہو گیا ہے۔ براہ کرم دوبارہ لاگ ان کریں۔",
+    "INVALID_RESET_TOKEN": "ری سیٹ لنک یا ٹوکن کی میعاد ختم ہو گئی ہے یا غلط ہے۔ نیا کوڈ طلب کریں۔",
+    "SERVER_ERROR": "کچھ غلط ہو گیا۔ براہ کرم بعد میں دوبارہ کوشش کریں۔",
+    "FORBIDDEN": "آپ کے پاس یہ کارروائی کرنے کی اجازت نہیں ہے۔",
+    "NETWORK_ERROR": "انٹرنیٹ کنکشن نہیں ہے۔ براہ کرم دوبارہ کوشش کریں۔",
+    "TIMEOUT_ERROR": "درخواست کا وقت ختم ہو گیا۔ براہ کرم دوبارہ کوشش کریں۔",
+    "UNKNOWN": "ایک غیر متوقع خرابی پیش آگئی۔",
+    "POST_NOT_FOUND": "یہ پوسٹ اب دستیاب نہیں ہے۔",
+    "POST_MEDIA_REQUIRED": "کم از کم ایک تصویر شامل کریں۔",
+    "POST_TOO_MANY_MEDIA": "اس پوسٹ میں بہت زیادہ تصاویر ہیں۔",
+    "CAPTION_TOO_LONG": "کیپشن بہت لمبا ہے۔",
+    "TOO_MANY_HASHTAGS": "کیپشن میں بہت زیادہ ہیش ٹیگز ہیں۔",
+    "TOO_MANY_MENTIONS": "کیپشن میں بہت زیادہ اکاؤنٹس کا ذکر ہے۔",
+    "INVALID_ASPECT_RATIO": "تصویر کی یہ شکل سپورٹ نہیں ہے۔",
+    "MEDIA_NOT_FOUND": "کچھ تصاویر اب دستیاب نہیں ہیں۔ دوبارہ کوشش کریں۔",
+    "INVALID_IMAGE": "یہ فائل سپورٹ شدہ تصویر نہیں ہے۔",
+    "FILE_TOO_LARGE": "یہ تصویر بہت بڑی ہے۔",
+    "UPLOAD_FAILED": "تصویر اپ لوڈ نہیں ہو سکی۔ دوبارہ کوشش کریں۔",
+    "RATE_LIMITED": "آپ یہ بہت زیادہ کر رہے ہیں۔ بعد میں کوشش کریں۔",
+    "CANNOT_FOLLOW_SELF": "آپ خود کو فالو نہیں کر سکتے۔"
+  },
+  "time": {
+    "justNow": "ابھی ابھی",
+    "minutes": "{{value}} منٹ",
+    "hours": "{{value}} گھنٹے",
+    "days": "{{value}} دن",
+    "weeks": "{{value}} ہفتے"
+  },
+  "app": {
+    "name": "OtaPoc"
+  },
+  "home": {
+    "welcome": "خوش آمدید، {{name}}",
+    "otaHint": "OTA اپڈیٹ آزمانے کے لیے یہ متن بدلیں اور npm run ota:stage چلائیں۔",
+    "environment": "ماحول",
+    "appVersion": "ایپ ورژن",
+    "otaChannel": "OTA چینل",
+    "otaBundle": "OTA بنڈل"
+  }
+}
