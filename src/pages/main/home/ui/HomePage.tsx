@@ -13,7 +13,11 @@ export const HomePage: React.FC = () => {
   const displayName = useAppSelector(selectCurrentUserDisplayName);
 
   return (
-    <Screen preset="scroll" header={<Header leftTitle={t(TRANSLATION_KEYS.APP_NAME)} />}>
+    <Screen
+      style={{ backgroundColor: 'red' }}
+      preset="scroll"
+      header={<Header leftTitle={t(TRANSLATION_KEYS.APP_NAME)} />}
+    >
       <Section>
         <Stack gap="sm">
           <Text variant="heading" weight="bold">
@@ -22,8 +26,8 @@ export const HomePage: React.FC = () => {
           <Text variant="caption">{t(TRANSLATION_KEYS.HOME_OTA_HINT)}</Text>
           <Text variant="caption">Test marker: OTA-3</Text>
           <Text variant="caption">
-            Device: {DeviceInfo.getModel()} · Build: {DeviceInfo.getBuildNumber()} · Version:{' '}
-            {DeviceInfo.getVersion()}
+            Device: {DeviceInfo.getModel()} · Build:{' '}
+            {DeviceInfo.getBuildNumber()} · Version: {DeviceInfo.getVersion()}
           </Text>
         </Stack>
       </Section>
