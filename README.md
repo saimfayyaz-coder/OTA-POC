@@ -1,97 +1,76 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# OTA POC (React Native + hot-updater)
 
-# Getting Started
+This is a proof of concept for Over-The-Air (OTA) updates in React Native. It ships JS-only changes to installed release builds without a store release. It uses [hot-updater](https://github.com/gronxb/hot-updater) with Supabase for storage, the database and the update server (an Edge Function).
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+- **Update strategy:** `fingerprint`. A bundle only reaches binaries whose native code matches `fingerprint.json`.
+- **Channels:** `dev`, `staging`, `production`.
+- **Debug builds** load JS from Metro. **Release builds** load the latest OTA bundle and fall back to the bundle shipped in the app.
 
-## Step 1: Start Metro
+## Supabase + hot-updater init (once)
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+1. Create a Supabase project at [supabase.com](https://supabase.com). Note its project ref (the `<project-ref>` in `https://<project-ref>.supabase.co`).
+2. Create a Supabase personal access token (Account → Access Tokens).
+3. Install the packages:
+   ```sh
+   npm i @hot-updater/react-native
+   npm i -D hot-updater @hot-updater/bare @hot-updater/supabase
+   ```
+4. Run init and choose **supabase** and **bare**:
+   ```sh
+   npx hot-updater init --provider supabase --build bare
+   ```
+   When prompted, give the project ref, the access token, a storage bucket name (`hot-updater-storage`) and an Edge Function name. Init then:
+   - creates the storage bucket and the database tables
+   - deploys the Edge Function that apps call for updates
+   - writes `hot-updater.config.ts` and saves inputs to `.env.hotupdater`
+5. Check `.env.hotupdater` against `.env.hotupdater.example`: the Supabase URL, service role key and bucket. Only the CLI uses this file. Keep it git-ignored and never bundle it.
+6. Create the client API key that the app sends as `x-api-key`:
+   ```sh
+   npx hot-updater api-key create
+   ```
+7. Verify the setup: `npx hot-updater doctor`.
+8. Create the first fingerprint: `npm run fingerprint`, then commit `fingerprint.json`.
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+To redo init later without prompts, run `npx hot-updater init --provider supabase --from-env-file .env.hotupdater`.
 
-```sh
-# Using npm
-npm start
+## App setup (once)
 
-# OR using Yarn
-yarn start
-```
+1. Copy `.env.example` to `.env.development`, `.env.staging` and `.env.production`. Set `HOT_UPDATER_URL` (`https://<project-ref>.supabase.co/functions/v1/<function-name>`) and `HOT_UPDATER_API_KEY` (the key from step 6 above, never the service role key). If `HOT_UPDATER_URL` is empty, OTA is off for that flavor.
+2. JS side: [otaClient.ts](src/shared/lib/ota/otaClient.ts) calls `HotUpdater.init(...)`, and [withOtaUpdates.tsx](src/app/lib/withOtaUpdates.tsx) wraps the app.
+3. Config lives in [hot-updater.config.ts](hot-updater.config.ts).
 
-## Step 2: Build and run your app
+## Android (done)
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+1. [MainApplication.kt](android/app/src/main/java/com/otapoc/MainApplication.kt): release builds use `HotUpdater.getJSBundleFile(applicationContext)`.
+2. [build.gradle](android/app/build.gradle): each flavor sets its channel with `manifestPlaceholders = [hotUpdaterChannel: "dev" | "staging" | "production"]`.
+3. Build and install a release APK: `npm run build:android:dev` (or `:stage` / `:prod`).
+4. Change JS, then deploy an OTA bundle: `npm run ota:dev` (or `ota:stage` / `ota:prod`).
+5. Restart the app. It downloads and applies the update.
 
-### Android
+## iOS (code done, needs a Mac to build)
 
-```sh
-# Using npm
-npm run android
+1. [AppDelegate.swift](ios/OtaPoc/AppDelegate.swift): `import HotUpdater`, and release builds use `HotUpdater.bundleURL()`.
+2. No Podfile edit is needed. Autolinking adds the `HotUpdater` pod.
+3. **Still to do on a Mac or cloud macOS CI:**
+   - `cd ios && bundle exec pod install`
+   - Set the channel by adding `HOT_UPDATER_CHANNEL` to `Info.plist`. If it is missing, the channel defaults to `production`.
+   - Point react-native-config at an env file, for example by building with `ENVFILE=.env.production`. Otherwise `HOT_UPDATER_URL` is empty and OTA is off.
+   - Build and install a Release build.
+4. Deploy an iOS OTA bundle. This works from Windows: `npx hot-updater deploy -p ios -c production -f`.
 
-# OR using Yarn
-yarn android
-```
+## Native changes
 
-### iOS
+OTA only carries JS and assets. After a native change (a new native library, permissions, icon or splash):
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+1. Bump `nativeVersion` in `hot-updater.config.ts` if the hash can't detect the change.
+2. Run `npm run fingerprint` and commit `fingerprint.json`.
+3. Ship a new store or APK build. Old binaries won't receive bundles built for the new fingerprint.
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+## Useful commands
 
-```sh
-bundle install
-```
-
-Then, and every time you update your native dependencies, run:
-
-```sh
-bundle exec pod install
-```
-
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
-
-```sh
-# Using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
-```
-
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
-
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
-
-## Step 3: Modify your app
-
-Now that you have successfully run the app, let's make changes!
-
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
-
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
-
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+| Command | What it does |
+| --- | --- |
+| `npm run ota:dev` / `ota:stage` / `ota:prod` | Deploy an Android OTA bundle to that channel |
+| `npx hot-updater deploy -p ios -c <channel> -f` | Deploy an iOS OTA bundle |
+| `npm run ota:console` | Open the hot-updater console (bundles, rollback, insights) |
+| `npm run fingerprint` | Regenerate `fingerprint.json` |
